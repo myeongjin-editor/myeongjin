@@ -110,7 +110,7 @@ section h2 {
   padding-bottom: 6px;
 }
 
-/* ✅ index 전용 - edited, writings 제목 밑 선 제거 */
+/* ✅ index 전용 - 담당 도서, 쓴 글 제목 밑 선 제거 */
 body#index section h2 {
   border-bottom: none;
 }
