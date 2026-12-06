@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[마케터 시바의 마케팅 정복기] 비상업적인 것의 힘을 믿어라! | Myeongjin Gwak</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  /* ===== writings 본문 전용 스타일 ===== */
+  main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 100px 20px 60px 20px;
+  }
+
+  /* 제목 */
+  .writing-title {
+    text-align: center;
+    font-size: 1.8em;
+    line-height: 1.3;
+    margin-bottom: 40px;
+  }
+
+  /* 본문 */
+  .writing-body {
+    font-size: 1.05em;
+    line-height: 1.75;
+    color: #222;
+  }
+
+  .writing-body p {
+    margin-bottom: 1.6em;
+  }
+
+  /* 본문 이미지 */
+  .writing-body img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+  }
+
+  /* 출처 */
+  .source {
+    text-align: right;
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 40px;
+  }
+
+  .source a {
+    color: #333;
+    text-decoration: underline;
+  }
+
+  .source a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+  }
+
+  /* ===== 반응형 ===== */
+  @media (max-width: 600px) {
+    main {
+      padding: 120px 12px 40px 12px;
+    }
+    .writing-title {
+      font-size: 1.4em;
+      margin-bottom: 25px;
+    }
+    .writing-body {
+      font-size: 1em;
+      line-height: 1.7;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- 헤더 (edited와 동일) -->
+<header>
+  <div class="header-container">
+    <h1><a href="../index.html">myeongjin</a></h1>
+    <nav>
+      <a href="../edited/index.html">담당 도서</a>
+      <a href="index.html">쓴 글</a>
+      <a href="../about/index.html">about</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 제목 (없을 수도 있음) -->
+  <h1 class="writing-title">[마케터 시바의 마케팅 정복기] 비상업적인 것의 힘을 믿어라!</h1>
+
+  <!-- 본문 -->
+  <section class="writing-body">
+    <p>
+     안녕하세요. 엊그제 주말 저녁이 되어서야 이번주 심심한 독후감이 제 차례라는 걸 깨닫고 부랴부랴 책을 펼쳐든 마케터 시바입니다. 저번 주말엔 별다른 일정이 없어서 책과 함께 보냈는데요(TMI: 머리도 했답니다!), 두 권이나 읽었는데 마케팅 책은 아니었다는... 그래서 급하게 전자책 단말기를 꺼내 들고 도서관 앱을 실행해 마케팅 카테고리를 뒤적이기 시작했습니다. 어엇. 읽지 않고는 못 배길 만한 제목의 책을 만났습니다. 광고계의 레전드! 광고 기획자 이근상의 『이것은 작은 브랜드를 위한 책』입니다.<br><br>
+    </p>
+    <img src="../images/post/231101.jpg" alt="이것은 작은 브랜드를 위한 책">
+    <p>
+      프롤로그를 지나 두 꼭지 정도 읽었을 때 감이 왔습니다. 아! 이 책은 제목에 충실한 책이다! 작은 브랜드에 몸담고 있는 마케터라면, 아니 작은 브랜드에서 일하는 모두가 읽어야 할 책이다!라는 생각이 들었지요. 목차만 봐도 조언으로 가득합니다. 각각의 글에서는 두어 개 브랜드의 이야기를 들려 주며 작은 브랜드를 위한 팁을 전하는데요, 그 이야기가 무척 재미있을뿐더러 저자의 주장에 고개가 절로 끄덕여집니다. 브랜드를 중심으로 이야기를 풀어간다는 게 이전에 읽었던 『브랜드 브랜딩 브랜디드』가 떠오르네요. 소개된 브랜드를 하나씩 검색해 보며 재미있게 읽고 있습니다. 몰랐던 사실도 알게 되고요(캠핑용 의자계의 탑인 헬리녹스(helinox)가 우리나라 브랜드였다니!!), 소개된 브랜드의 제품을 욕망하기도 하고요(캠핑용 의자가 500g밖에 안 된다고??? 그럼 사야지...!?)<br><br>
+      아직 절반밖에 읽지 않았지만, 유익한 조언이 많았습니다. 가장 와닿는 팁은 이 책의 핵심 메시지라고 할 수 있는 '한 우물을 깊게 파라'는 것이었어요. 저자는 깊이가 작은 브랜드만이 할 수 있는 일이라고 이야기합니다. 이를 위해 다리미 하나만 만들고 있는 스위스 기업 로라스타(Laurastar)를 소개합니다. 또 하나 인상 깊었던 건 성공을 크기가 아닌 존재감으로 규정하는 것이었어요. 첫 꼭지에서 소개하는 타라북스(Tara Books)가 그 예지요. <br><br>
+      이 책에서 소개하는 대부분의 브랜드가 그런 힘을 가진 기업들이라고 볼 수 있겠네요. 저자는 계속해서 "경쟁의 영역을 최대한 좁혀라"라고 조언합니다. 마케팅 책을 읽을 때면 언제나 원더박스를 대입해 봅니다. 올해 펴낸 책을 살펴보니 인문/사회, 어린이/청소년, 에세이를 중심으로 펴내고 있지만 자녀교육에 관한 책도, 자기계발에 관한 책도 있군요. 엊그제 참새 부장님이 내년 계획을 세우기 위한 회의를 준비하며 앞으로 원더박스의 방향에 대해 고민해 보면 좋겠다는 이야기를 했는데, 우리가 잘할 수 있는 지점을 찾는 게 중요하다는 걸 다시금 깨닫습니다.<br><br>
+      이런 질문도 던져 봅니다. 원더박스는 깊이가 있는가? 독자들에게 얼마나 존재감이 있을까? 사실 아직 갈 길이 멀어 보입니다. 한 가지 희망을 찾는다면 모든 브랜딩 관련 책에서 이야기하는 진정성인데요, 비상업적인 것의 힘을 믿어라라는 제목의 글을 읽으면서 매주 뉴스레터를 보내는 동력에 대해 생각했습니다. 사실 뉴스레터가 당장 매출로 이어지는 활동은 아니지요. 그렇지만 독자분들과 연결된다는 감각, 매번 레터를 확인해 주는 구독자들과의 교감, 그리고 이를 통해 우리 브랜드를 좀 더 친근하게 느꼈으면 하는 마음으로 매주 열심히 보내고 있습니다. 앞으로도 성심껏 책 만들고 열심히 팔아 보겠습니다. 고맙습니다! :)<br>
+    </p>
+    <img src="../images/post/231101-1.jpg" alt="이것은 작은 브랜드를 위한 책">
+    <p>
+      📚이근상, 이것은 작은 브랜드를 위한 책, 몽스북(2022.05.03. 출간)
+    </p>
+  </section>
+
+  <!-- 출처 -->
+  <div class="source">
+    <a href="https://stib.ee/pHa9" target="_blank">원더박스 뉴스레터 26호</a>
+  </div>
+</main>
+
+<!-- 홈 버튼 -->
+<nav class="home-button">
+  <a href="index.html">...</a>
+</nav>
+  
+<footer>
+  © 2025 Myeongjin Gwak
+</footer>
+
+</body>
+</html>
